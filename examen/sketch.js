@@ -99,6 +99,9 @@ let aireManana = 45;
 let aireTarde = 75;
 
 // Primero lluvia/calor; si ambos cumplen, comparar el índice de aire.
+// Sebastián: el calor y la lluvia deciden primero y el aire solo desempata.
+// Así una franja con 25 °C o más, o con lluvia, nunca gana por tener mejor aire.
+// Descarté sumar un puntaje con las tres variables: podía recomendar una franja que Gonzalo no aceptaría.
 function compararHorarios() {
   if (temperaturaManana === null || temperaturaTarde === null ||
       lluviaManana === null || lluviaTarde === null ||
