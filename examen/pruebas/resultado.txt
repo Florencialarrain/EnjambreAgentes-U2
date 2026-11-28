@@ -1,0 +1,12 @@
+23 de noviembre de 2026
+Pruebas automáticas: PASS
+Comparación, umbral exacto de 25 °C, lluvia, aire, null, cero real,
+calibración limitada, dato viejo, fuente ausente, JSON incompleto e
+identidad del archivo fuentes.js respecto al original del profesor.
+
+Pruebas de navegador: fuentes reales y simuladas; cambio de fecha;
+falta controlada de clima y aire; error HTTP por URL inexistente para
+cada fuente, por separado; restauración de la versión normal.
+Capturas en evidencia/.
+No se simuló el paso de dos horas en el navegador: el estado de dato viejo
+se verificó con la prueba automática controlando la edad de la respuesta.

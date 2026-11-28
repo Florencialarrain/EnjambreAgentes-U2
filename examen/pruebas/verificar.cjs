@@ -1,0 +1,18 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const root=process.argv[2],s=fs.readFileSync(root+'/sketch.js','utf8');
+let data={},edad=0;
+const c={console,Date,map:(v,a,b,x,y)=>x+(v-a)*(y-x)/(b-a),constrain:(v,a,b)=>Math.max(a,Math.min(b,v)),millis:()=>30000,segundosSinDatos:()=>edad,datosDe:n=>data[n]??null};
+vm.createContext(c);vm.runInContext(s,c);const run=x=>vm.runInContext(x,c);
+run('usarClimaSimulado=true;usarAireSimulado=true;leerClimaCalibrado();leerAireCalibrado()');assert.match(run('compararHorarios()'),/Conviene la mañana/);
+run('temperaturaManana=25;temperaturaTarde=24');assert.match(run('compararHorarios()'),/Conviene la tarde/);
+run('temperaturaManana=24;lluviaManana=1;lluviaTarde=1');assert.match(run('compararHorarios()'),/Ninguno cumple/);
+run('lluviaManana=0;lluviaTarde=0;aireManana=30;aireTarde=60');assert.match(run('compararHorarios()'),/mañana tiene menor/);
+run('aireManana=null');assert.match(run('compararHorarios()'),/incompleta/);
+assert.equal(run('calibrar(null,0,40)'),null);assert.equal(run('calibrar(-5,0,40)'),0);assert.equal(run('calibrar(50,0,40)'),1);
+run('usarClimaSimulado=false;usarAireSimulado=false');edad=7201;assert.equal(run('estadoClima()'),'dato viejo');assert.equal(run('leerMaximoClima("temperature_2m",[7])'),null);
+edad=Infinity;assert.equal(run('estadoAire()'),'sin datos');edad=0;
+data.clima={hourly:{}};assert.equal(run('leerMaximoClima("temperature_2m",[7])'),null);
+const fecha=run('fecha');data.clima={hourly:{time:[fecha+'T07:00'],temperature_2m:[0]}};assert.equal(run('leerMaximoClima("temperature_2m",[7])'),0);assert.equal(run('leerMaximoClima("temperature_2m",[7,8])'),null);
+data.clima.hourly.temperature_2m=[null];assert.equal(run('leerMaximoClima("temperature_2m",[7])'),null);
+assert(fs.readFileSync(root+'/fuentes.js').equals(fs.readFileSync(root+'/referencia-profesor/fuentes.js')));
+console.log('PASS — comparación, umbral de 25 °C, lluvia, aire, null, cero real, calibración limitada, dato viejo, fuente ausente, JSON incompleto y archivo original del profesor.');
