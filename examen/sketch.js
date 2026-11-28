@@ -236,6 +236,9 @@ function keyPressed() {
 }
 
 // Segunda fuente: mismo patrón de estado y lectura que usamos con el clima.
+// Sebastián: el aire tiene su propio estado, separado del clima, para que si falla una fuente la otra siga mostrando sus datos.
+// Dato viejo a los 120 minutos: el aire se consulta cada 60, así que se tolera una consulta perdida antes de dejar de usarlo.
+// Descarté seguir mostrando el último valor aunque estuviera viejo: la recomendación podría basarse en un aire que ya no corresponde.
 function estadoAire() {
   if (fallaAire) return 'sin datos: prueba de falla';
   if (usarAireSimulado) return 'simulado';
