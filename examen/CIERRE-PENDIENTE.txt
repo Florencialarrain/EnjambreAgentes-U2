@@ -1,0 +1,16 @@
+CIERRE DEL INFORME
+
+Enlaces de publicación:
+Carpeta: https://github.com/Florencialarrain/EnjambreAgentes-U2/tree/main/examen
+Versión: https://github.com/Florencialarrain/EnjambreAgentes-U2/releases/tag/examen
+
+La publicación técnica no completa los registros del equipo. Sigue pendiente:
+1. Fechas de las conversaciones y resultado de la prueba de diez segundos con Gonzalo.
+2. Decisión y commit real de cada integrante. La integración publicada desde
+la cuenta de Florencia con apoyo de IA no demuestra tres aportes individuales.
+3. Fuentes alternativas efectivamente probadas y una predicción que no se cumplió.
+4. Confirmar coordenadas, justificar rangos y validar reglas de lluvia, aire y
+franjas de tráfico de prueba con Gonzalo.
+5. Revisar el informe con esos registros, ensayar y entregar la versión completada.
+
+El informe editable con enlaces es Informe-editable-con-enlaces.docx.

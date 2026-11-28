@@ -1,0 +1,22 @@
+REGISTRO DE ESTA PREPARACIÓN — 23 de noviembre de 2026
+
+Se reunieron los pasos realizados en una carpeta ejecutable examen.
+Se conservó fuentes.js idéntico al archivo del profesor.
+Se incorporaron lecturas calibradas por fuente, comentario inicial exigido,
+selector de día, mapa estático y avisos de tráfico por horario.
+Se corrigió la lectura de una respuesta sin arreglos horarios.
+Se verificaron reglas de comparación, límites, null, cero real y datos viejos.
+Se ejecutaron en navegador fuentes reales y simuladas.
+Se provocaron peticiones fallidas de clima y aire con dirección inexistente.
+Se comprobó que las fallas suspenden el cruce y que al restaurar vuelve.
+Se guardaron cuatro capturas de evidencia.
+Se redactó y revisó un informe editable con seis secciones y anexos.
+Se revisó el repositorio público autorizado: contiene unidades anteriores;
+no acredita todavía los aportes del examen.
+Preparación realizada con apoyo de IA. Este registro no reemplaza las
+bitácoras de trabajo en clase ni los commits propios de los integrantes.
+
+28 de noviembre de 2026
+Se preparó la publicación en GitHub desde la cuenta autorizada de Florencia,
+con apoyo de IA, y se incorporaron los enlaces al informe. La autoría de
+esta integración no sustituye el registro individual de los estudiantes.

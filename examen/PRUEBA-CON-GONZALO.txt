@@ -1,0 +1,44 @@
+PRUEBA DE USO — CUÁNDO PEDALEAMOS
+
+Fecha y hora: ____________________
+Quién observa: ____________________
+Versión: paso-11-vista-gonzalo
+
+Decir al comenzar: “Queremos ver si la página se entiende. Elige un día
+para ir a El Durazno y úsala para decidir cuándo salir”.
+Dejar que la use primero sin explicarle cada cuadro.
+
+1. ¿Qué horario elegirías y por qué?
+Respuesta: ____________________________________________________
+¿Encontró la recomendación sin ayuda?: _________________________
+
+2. ¿A qué hora saldrías de casa?
+Respuesta: ____________________________________________________
+
+3. ¿Qué entiendes del aviso amarillo de tráfico?
+Respuesta: ____________________________________________________
+¿Comprende que es por horario y no tráfico en vivo?: ____________
+
+4. ¿Cómo revisarías el tráfico actual antes de salir?
+Respuesta / acción observada: __________________________________
+
+5. Cambia el día de salida. ¿Qué información cambió?
+Respuesta / acción observada: __________________________________
+
+6. ¿Qué no entendiste o qué te falta para tomar la decisión?
+Respuesta: ____________________________________________________
+
+REGISTRO DEL EQUIPO
+Dificultad observada: ___________________________________________
+Ayuda que hubo que dar: _________________________________________
+Cambio que haremos: _____________________________________________
+Motivo del cambio: ______________________________________________
+Resultado al volver a probar: ___________________________________
+
+PRUEBAS TÉCNICAS REALIZADAS EN ESTA SESIÓN
+Se activó una falta simulada de clima: mostró “sin datos” y
+“Comparación incompleta: falta información”.
+Se activó una falta simulada de aire: mismo resultado.
+Se restauraron las fuentes y volvió la recomendación.
+Estas son pruebas controladas del programa, no una desconexión real.
+Las respuestas de Gonzalo se completan después de la prueba con él.

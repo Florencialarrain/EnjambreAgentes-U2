@@ -1,0 +1,45 @@
+ENSAYO DE SIETE MINUTOS
+
+0:00 a 1:00 — Presentar a Gonzalo y la decisión.
+Explicar sus dos horarios y su preferencia de calor bajo 25 °C.
+No decir que es una aplicación de navegación ni un pronóstico medido en el cerro.
+
+1:00 a 2:00 — Mostrar las dos fuentes y su estado.
+Clima: temperatura y precipitación. Aire: US AQI y UV.
+Son dos servicios de Open-Meteo. Consultas cada 60 minutos.
+
+2:00 a 3:20 — Elegir fecha, comparar mañana y tarde y leer el resultado.
+Explicar el cruce: clima compatible y luego menor índice de aire.
+Mostrar que UV y tráfico son información adicional.
+
+3:20 a 4:30 — Mostrar una falla.
+C deja el clima sin datos. La recomendación debe detenerse.
+C restaura; A prueba el aire; A restaura.
+Para mostrar una consulta realmente fallida: cambiar probarFallaDeRed a
+'clima' y recargar. Esperar más de 20 segundos. Luego devolver a '' y recargar.
+S muestra las fuentes simuladas. Volver a S antes de terminar.
+
+4:30 a 5:30 — Mostrar qué cambió tras hablar con Gonzalo.
+La frase del tráfico se simplificó y se añadió el recorrido.
+Distinguir sus comentarios anteriores del resultado de una nueva prueba.
+
+5:30 a 6:30 — Cada integrante explica una decisión real de su trabajo.
+Mostrar su función en sketch.js, la alternativa y el motivo de su elección.
+No asignar decisiones que otra persona no pueda explicar.
+
+6:30 a 7:00 — Cierre y límites.
+Mapa fijo, tráfico por horario, datos modelados y punto aproximado.
+Explicar la mejora que harían primero.
+
+PARA LA DEFENSA INDIVIDUAL
+- setup prepara la pantalla, el selector y las fuentes.
+- draw dibuja usando los datos actuales; no hace peticiones por cuadro.
+- leerMaximoClima y leerMaximoAire buscan horas del día elegido.
+- leerClimaCalibrado y leerAireCalibrado devuelven señales entre 0 y 1.
+- compararHorarios cruza ambas fuentes y conserva null como falta de datos.
+- dibujarTarjeta recibe argumentos y reutiliza el mismo dibujo.
+- fuentes.js es la pieza original del profesor. sketch.js es la adaptación.
+- P registra rangos observados; R reinicia las mediciones.
+
+Cambiar limiteCalor cambia la comparación, pero las frases dicen 25 °C.
+Si lo modifican para otra persona, deben actualizar también esos mensajes.
