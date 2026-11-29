@@ -319,6 +319,8 @@ function dibujarTarjeta(x, titulo, horario, salida, temperatura, lluvia, aire, u
 }
 
 // Cada lectura entrega señales entre 0 y 1; null conserva la ausencia de datos.
+// Vicente: escalas fijas de 0 a 40 °C y de 0 a 200 US AQI para poder comparar las barras entre días.
+// Descarté escalar con los valores del día: la barra cambiaría cada día.
 function leerClimaCalibrado() {
   actualizarClima();
   return {
